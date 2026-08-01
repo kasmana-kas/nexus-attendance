@@ -182,7 +182,7 @@ with st.container():
         
         # Generate QR code pointing to the app's URL (in production, use actual deployed URL)
         # For local dev, we use the Streamlit sharing URL or localhost
-        app_url = "https://nexus-launch-event.streamlit.app/"  # placeholder – update to your deployed URL
+        app_url = "https://kasmana-kas-nexus-attendance.streamlit.app/"  # placeholder – update to your deployed URL
         # If running locally, you can use: app_url = "http://localhost:8501"
         qr_img_b64 = generate_qr_code(app_url)
         st.markdown(
